@@ -1,0 +1,7 @@
+id = "inkwell-theme"
+name = "Inkwell"
+version = "0.1.0"
+schema_version = 1
+authors = ["perpiris"]
+description = "Graphite-black dark themes with a red (Ember) or green (Moss) accent."
+repository = "https://github.com/perpiris/inkwell-theme"

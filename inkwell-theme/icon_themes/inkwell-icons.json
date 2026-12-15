@@ -1,0 +1,485 @@
+{
+  "$schema": "https://zed.dev/schema/icon_themes/v0.3.0.json",
+  "name": "Inkwell Icons",
+  "author": "perpiris",
+  "themes": [
+    {
+      "name": "Inkwell Ember Icons",
+      "appearance": "dark",
+      "directory_icons": {
+        "collapsed": "./icons/folder-ember.svg",
+        "expanded": "./icons/folder-ember-open.svg"
+      },
+      "named_directory_icons": {
+        "bin": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        "obj": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        "node_modules": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        ".git": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        ".vs": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        ".idea": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        ".vscode": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        "dist": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        "out": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        ".angular": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        ".zed": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        }
+      },
+      "chevron_icons": {
+        "collapsed": "./icons/chevron-right.svg",
+        "expanded": "./icons/chevron-down.svg"
+      },
+      "file_stems": {
+        "Dockerfile": "docker",
+        "docker-compose.yml": "docker",
+        "docker-compose.yaml": "docker",
+        "compose.yml": "docker",
+        "compose.yaml": "docker",
+        ".dockerignore": "docker",
+        ".gitignore": "git",
+        ".gitattributes": "git",
+        ".gitmodules": "git",
+        ".gitkeep": "git",
+        "LICENSE": "license",
+        "LICENSE.md": "license",
+        "LICENSE.txt": "license",
+        ".env": "env",
+        ".env.local": "env",
+        ".env.development": "env",
+        ".env.production": "env",
+        ".editorconfig": "config",
+        ".prettierrc": "config",
+        ".eslintrc": "config",
+        "package-lock.json": "lock",
+        "pnpm-lock.yaml": "lock",
+        "yarn.lock": "lock",
+        "packages.lock.json": "lock"
+      },
+      "file_suffixes": {
+        "cs": "csharp",
+        "csx": "csharp",
+        "cshtml": "razor",
+        "razor": "razor",
+        "csproj": "dotnet",
+        "fsproj": "dotnet",
+        "vbproj": "dotnet",
+        "props": "dotnet",
+        "targets": "dotnet",
+        "sln": "solution",
+        "slnx": "solution",
+        "json": "json",
+        "jsonc": "json",
+        "json5": "json",
+        "yml": "yaml",
+        "yaml": "yaml",
+        "ts": "typescript",
+        "tsx": "typescript",
+        "mts": "typescript",
+        "cts": "typescript",
+        "spec.ts": "test",
+        "test.ts": "test",
+        "spec.js": "test",
+        "test.js": "test",
+        "js": "javascript",
+        "jsx": "javascript",
+        "mjs": "javascript",
+        "cjs": "javascript",
+        "html": "html",
+        "htm": "html",
+        "css": "css",
+        "scss": "css",
+        "sass": "css",
+        "less": "css",
+        "md": "markdown",
+        "mdx": "markdown",
+        "dockerfile": "docker",
+        "sql": "sql",
+        "ps1": "powershell",
+        "psm1": "powershell",
+        "psd1": "powershell",
+        "sh": "shell",
+        "bash": "shell",
+        "zsh": "shell",
+        "cmd": "shell",
+        "bat": "shell",
+        "toml": "toml",
+        "xml": "xml",
+        "xaml": "xml",
+        "config": "xml",
+        "resx": "xml",
+        "env": "env",
+        "log": "log",
+        "lock": "lock",
+        "png": "image",
+        "jpg": "image",
+        "jpeg": "image",
+        "gif": "image",
+        "webp": "image",
+        "svg": "image",
+        "ico": "image",
+        "bmp": "image",
+        "txt": "text",
+        "ini": "config",
+        "editorconfig": "config",
+        "cfg": "config",
+        "conf": "config"
+      },
+      "file_icons": {
+        "csharp": {
+          "path": "./icons/csharp.svg"
+        },
+        "razor": {
+          "path": "./icons/razor.svg"
+        },
+        "dotnet": {
+          "path": "./icons/dotnet.svg"
+        },
+        "solution": {
+          "path": "./icons/solution.svg"
+        },
+        "json": {
+          "path": "./icons/json.svg"
+        },
+        "yaml": {
+          "path": "./icons/yaml.svg"
+        },
+        "typescript": {
+          "path": "./icons/typescript.svg"
+        },
+        "javascript": {
+          "path": "./icons/javascript.svg"
+        },
+        "html": {
+          "path": "./icons/html.svg"
+        },
+        "css": {
+          "path": "./icons/css.svg"
+        },
+        "markdown": {
+          "path": "./icons/markdown.svg"
+        },
+        "docker": {
+          "path": "./icons/docker.svg"
+        },
+        "git": {
+          "path": "./icons/git.svg"
+        },
+        "sql": {
+          "path": "./icons/sql.svg"
+        },
+        "powershell": {
+          "path": "./icons/powershell.svg"
+        },
+        "shell": {
+          "path": "./icons/shell.svg"
+        },
+        "toml": {
+          "path": "./icons/toml.svg"
+        },
+        "xml": {
+          "path": "./icons/xml.svg"
+        },
+        "env": {
+          "path": "./icons/env.svg"
+        },
+        "license": {
+          "path": "./icons/license.svg"
+        },
+        "log": {
+          "path": "./icons/log.svg"
+        },
+        "config": {
+          "path": "./icons/config.svg"
+        },
+        "test": {
+          "path": "./icons/test.svg"
+        },
+        "image": {
+          "path": "./icons/image.svg"
+        },
+        "lock": {
+          "path": "./icons/lock.svg"
+        },
+        "text": {
+          "path": "./icons/text.svg"
+        },
+        "default": {
+          "path": "./icons/file.svg"
+        },
+        "file": {
+          "path": "./icons/file.svg"
+        }
+      }
+    },
+    {
+      "name": "Inkwell Moss Icons",
+      "appearance": "dark",
+      "directory_icons": {
+        "collapsed": "./icons/folder-moss.svg",
+        "expanded": "./icons/folder-moss-open.svg"
+      },
+      "named_directory_icons": {
+        "bin": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        "obj": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        "node_modules": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        ".git": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        ".vs": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        ".idea": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        ".vscode": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        "dist": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        "out": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        ".angular": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        },
+        ".zed": {
+          "collapsed": "./icons/folder-dim.svg",
+          "expanded": "./icons/folder-dim-open.svg"
+        }
+      },
+      "chevron_icons": {
+        "collapsed": "./icons/chevron-right.svg",
+        "expanded": "./icons/chevron-down.svg"
+      },
+      "file_stems": {
+        "Dockerfile": "docker",
+        "docker-compose.yml": "docker",
+        "docker-compose.yaml": "docker",
+        "compose.yml": "docker",
+        "compose.yaml": "docker",
+        ".dockerignore": "docker",
+        ".gitignore": "git",
+        ".gitattributes": "git",
+        ".gitmodules": "git",
+        ".gitkeep": "git",
+        "LICENSE": "license",
+        "LICENSE.md": "license",
+        "LICENSE.txt": "license",
+        ".env": "env",
+        ".env.local": "env",
+        ".env.development": "env",
+        ".env.production": "env",
+        ".editorconfig": "config",
+        ".prettierrc": "config",
+        ".eslintrc": "config",
+        "package-lock.json": "lock",
+        "pnpm-lock.yaml": "lock",
+        "yarn.lock": "lock",
+        "packages.lock.json": "lock"
+      },
+      "file_suffixes": {
+        "cs": "csharp",
+        "csx": "csharp",
+        "cshtml": "razor",
+        "razor": "razor",
+        "csproj": "dotnet",
+        "fsproj": "dotnet",
+        "vbproj": "dotnet",
+        "props": "dotnet",
+        "targets": "dotnet",
+        "sln": "solution",
+        "slnx": "solution",
+        "json": "json",
+        "jsonc": "json",
+        "json5": "json",
+        "yml": "yaml",
+        "yaml": "yaml",
+        "ts": "typescript",
+        "tsx": "typescript",
+        "mts": "typescript",
+        "cts": "typescript",
+        "spec.ts": "test",
+        "test.ts": "test",
+        "spec.js": "test",
+        "test.js": "test",
+        "js": "javascript",
+        "jsx": "javascript",
+        "mjs": "javascript",
+        "cjs": "javascript",
+        "html": "html",
+        "htm": "html",
+        "css": "css",
+        "scss": "css",
+        "sass": "css",
+        "less": "css",
+        "md": "markdown",
+        "mdx": "markdown",
+        "dockerfile": "docker",
+        "sql": "sql",
+        "ps1": "powershell",
+        "psm1": "powershell",
+        "psd1": "powershell",
+        "sh": "shell",
+        "bash": "shell",
+        "zsh": "shell",
+        "cmd": "shell",
+        "bat": "shell",
+        "toml": "toml",
+        "xml": "xml",
+        "xaml": "xml",
+        "config": "xml",
+        "resx": "xml",
+        "env": "env",
+        "log": "log",
+        "lock": "lock",
+        "png": "image",
+        "jpg": "image",
+        "jpeg": "image",
+        "gif": "image",
+        "webp": "image",
+        "svg": "image",
+        "ico": "image",
+        "bmp": "image",
+        "txt": "text",
+        "ini": "config",
+        "editorconfig": "config",
+        "cfg": "config",
+        "conf": "config"
+      },
+      "file_icons": {
+        "csharp": {
+          "path": "./icons/csharp.svg"
+        },
+        "razor": {
+          "path": "./icons/razor.svg"
+        },
+        "dotnet": {
+          "path": "./icons/dotnet.svg"
+        },
+        "solution": {
+          "path": "./icons/solution.svg"
+        },
+        "json": {
+          "path": "./icons/json.svg"
+        },
+        "yaml": {
+          "path": "./icons/yaml.svg"
+        },
+        "typescript": {
+          "path": "./icons/typescript.svg"
+        },
+        "javascript": {
+          "path": "./icons/javascript.svg"
+        },
+        "html": {
+          "path": "./icons/html.svg"
+        },
+        "css": {
+          "path": "./icons/css.svg"
+        },
+        "markdown": {
+          "path": "./icons/markdown.svg"
+        },
+        "docker": {
+          "path": "./icons/docker.svg"
+        },
+        "git": {
+          "path": "./icons/git.svg"
+        },
+        "sql": {
+          "path": "./icons/sql.svg"
+        },
+        "powershell": {
+          "path": "./icons/powershell.svg"
+        },
+        "shell": {
+          "path": "./icons/shell.svg"
+        },
+        "toml": {
+          "path": "./icons/toml.svg"
+        },
+        "xml": {
+          "path": "./icons/xml.svg"
+        },
+        "env": {
+          "path": "./icons/env.svg"
+        },
+        "license": {
+          "path": "./icons/license.svg"
+        },
+        "log": {
+          "path": "./icons/log.svg"
+        },
+        "config": {
+          "path": "./icons/config.svg"
+        },
+        "test": {
+          "path": "./icons/test.svg"
+        },
+        "image": {
+          "path": "./icons/image.svg"
+        },
+        "lock": {
+          "path": "./icons/lock.svg"
+        },
+        "text": {
+          "path": "./icons/text.svg"
+        },
+        "default": {
+          "path": "./icons/file.svg"
+        },
+        "file": {
+          "path": "./icons/file.svg"
+        }
+      }
+    }
+  ]
+}
