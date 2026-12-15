@@ -26,6 +26,7 @@ To change the colors, see [`inkwell-theme/README.md`](inkwell-theme/README.md).
 2. Run `windows-terminal/install-theme.ps1`. It adds the window themes to your `settings.json` and makes a backup first.
 3. Restart Windows Terminal.
 4. In **Settings**, select the **Inkwell Ember** or **Inkwell Moss** color scheme for each profile.
+5. Optional: in PowerShell 7, run `windows-terminal/install-profile.ps1`. It adds 1 setting to your `$PROFILE`. Then `ls` shows directories in sand (`#c2b4a3`) and not on a blue background.
 
 ## License
 
