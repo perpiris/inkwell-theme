@@ -1,4 +1,4 @@
-# Adds the Inkwell Ember and Inkwell Moss window themes (tab bar, tabs, window frame)
+# Adds the Inkwell Ember and Inkwell Moss window themes (tab bar and tabs)
 # to the Windows Terminal settings.json, and selects Inkwell Moss.
 # Windows Terminal does not load themes from fragments, so this edits settings.json.
 # It makes a backup first and restores it if the result is not valid JSON.
@@ -12,17 +12,17 @@ if ($text -match '"name":\s*"Inkwell (Ember|Moss)"\s*,\s*"window"') { "The Inkwe
 $backup = "$settings.inkwell.bak"
 Copy-Item $settings $backup -Force
 
-function Get-ThemeJson([string]$name, [string]$accent) {
+function Get-ThemeJson([string]$name) {
 @"
         {
             "name": "$name",
-            "window": { "applicationTheme": "dark", "useMica": false, "frame": "$accent", "unfocusedFrame": "#232427" },
+            "window": { "applicationTheme": "dark", "useMica": false },
             "tabRow": { "background": "#070708FF", "unfocusedBackground": "#070708FF" },
             "tab": { "background": "terminalBackground", "unfocusedBackground": "#070708FF", "showCloseButton": "hover" }
         },
 "@
 }
-$themes = (Get-ThemeJson 'Inkwell Ember' '#E5484D') + "`n" + (Get-ThemeJson 'Inkwell Moss' '#4CC38A') + "`n"
+$themes = (Get-ThemeJson 'Inkwell Ember') + "`n" + (Get-ThemeJson 'Inkwell Moss') + "`n"
 
 $rx = [regex]'"themes"\s*:\s*\[\s*\r?\n'
 if (-not $rx.IsMatch($text)) { throw 'Could not find the "themes" list in settings.json. Nothing changed.' }
